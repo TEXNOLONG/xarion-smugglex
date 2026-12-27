@@ -1,3 +1,9 @@
+# XARION / smugglex
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 <div align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/static/images/smugglex-dark.png" width="500px;">
